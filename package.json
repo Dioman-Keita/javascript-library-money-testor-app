@@ -10,12 +10,20 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "big.js": "^7.0.1",
+    "clsx": "^2.1.1",
+    "currency.js": "^2.0.4",
+    "decimal.js": "^10.6.0",
+    "dinero.js": "^2.0.2",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "react-router": "^8.3.0",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.3.3",
+    "@types/big.js": "^7.0.0",
     "@types/node": "^24.13.3",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",

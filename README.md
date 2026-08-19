@@ -1,3 +1,25 @@
+# Money Testor
+
+Playground React + TypeScript pour comparer des bibliothèques de gestion monétaire.
+
+## Architecture
+
+- `src/components`: composants UI, layout et composants partagés
+- `src/constants`: devises et configurations fixes
+- `src/hooks`: hooks React réutilisables
+- `src/pages`: écrans associés aux routes
+- `src/routes`: configuration du routeur React
+- `src/services`: adaptateurs purs pour chaque bibliothèque
+- `src/types`: contrats TypeScript communs
+
+## Développement
+
+```bash
+npm install
+npm run dev
+```
+
+Validation : `npm run lint` et `npm run build`.
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
